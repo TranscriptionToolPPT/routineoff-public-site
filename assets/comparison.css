@@ -1,0 +1,13 @@
+.compare-section { padding: 48px 0; }
+.compare-section h2 { margin: 0 0 12px; }
+.compare-section p { max-width: 70ch; }
+.compare-points { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; padding: 0; margin: 24px 0 0; list-style: none; }
+.compare-points li { border: 1px solid rgba(16, 52, 42, .18); border-radius: 12px; padding: 18px; background: #fff; }
+.compare-points strong { display: block; font-size: 1.6rem; line-height: 1.2; color: #10342a; }
+.compare-points span { display: block; margin-top: 6px; }
+.compare-scroll { overflow-x: auto; margin-top: 20px; }
+.compare-table { min-width: 620px; background: #fff; }
+.compare-table th, .compare-table td { border: 1px solid rgba(16, 52, 42, .18); padding: 10px 12px; text-align: start; vertical-align: top; }
+.compare-table thead th { background: #10342a; color: #fff; }
+.compare-table td.ours { font-weight: 700; }
+.compare-note { font-size: .92rem; opacity: .85; }
