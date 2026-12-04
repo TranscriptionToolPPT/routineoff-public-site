@@ -6,6 +6,7 @@
 .compare-points strong { display: block; font-size: 1.6rem; line-height: 1.2; color: #10342a; }
 .compare-points span { display: block; margin-top: 6px; }
 .compare-scroll { overflow-x: auto; margin-top: 20px; }
+.compare-scroll:focus-visible { outline: 3px solid #168b69; outline-offset: 3px; }
 .compare-table { min-width: 620px; background: #fff; }
 .compare-table th, .compare-table td { border: 1px solid rgba(16, 52, 42, .18); padding: 10px 12px; text-align: start; vertical-align: top; }
 .compare-table thead th { background: #10342a; color: #fff; }

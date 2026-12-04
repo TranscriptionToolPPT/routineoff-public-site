@@ -33,7 +33,7 @@
       <div class="wrap">
         <div class="hero-copy">
           <h1 id="main-title">Word count software, <em>tested on the same files</em></h1>
-          <p class="lead">We counted one set of test files with known word totals in RoutineOff Word Count Tool and in FineCount 3.0. Word Count Tool read every scanned page, counted Arabic correctly and finished Word batches about 50 times faster, with no Microsoft Office on the PC.</p>
+          <p class="lead">We compared RoutineOff Word Count Tool and FineCount 3.0 on files with known word totals. Word Count Tool returned counts for all the scanned PDFs in the test and matched the reference counts on the Arabic PDF and Word samples shown below. In the separate DOCX timing runs, it processed about 50 times as many files per second.</p>
           <div class="hero-actions"><a class="button dark" href="/word-count-tool/download/?trial=1">Try it free for 4 days</a> <a class="hero-jump" href="#results">See the numbers <span aria-hidden="true">↓</span></a></div>
         </div>
       </div>
@@ -41,12 +41,12 @@
 
     <section class="compare-section" aria-labelledby="why-title">
       <div class="wrap">
-        <h2 id="why-title">What Word Count Tool does that the others do not</h2>
+        <h2 id="why-title">What Word Count Tool offers</h2>
         <ul class="compare-points">
-          <li><strong>Scans are counted</strong><span>Scanned PDFs and photos of pages are read and counted. A tool without OCR reports zero for them.</span></li>
-          <li><strong>Arabic is counted right</strong><span>Arabic PDFs and text with diacritics and kashida match Microsoft Word’s count.</span></li>
+          <li><strong>Counts words in scans</strong><span>Uses OCR to read scanned PDFs and photos of pages. The table below shows how closely the scan counts matched the known totals.</span></li>
+          <li><strong>Arabic word counting</strong><span>The Arabic text PDF and the Word file with diacritics and kashida matched their reference counts in these tests.</span></li>
           <li><strong>No language to pick</strong><span>Arabic and English scans are detected automatically, even on the same page. Reading data for 65 languages is included.</span></li>
-          <li><strong>100 Word files in 3.7 seconds</strong><span>100,000 words across 100 DOCX files, counted in one batch on a laptop.</span></li>
+          <li><strong>100 Word files in 3.7 seconds</strong><span>100,000 words across 100 DOCX files in the timing run on our test laptop.</span></li>
           <li><strong>No Microsoft Office needed</strong><span>Word, Excel and PowerPoint files are read directly, so the count does not depend on what is installed.</span></li>
           <li><strong>One total you can quote from</strong><span>Add a folder or a ZIP, get a per-file list and a total, and export it to Excel.</span></li>
         </ul>
@@ -57,7 +57,7 @@
       <div class="wrap">
         <h2 id="results-title">Test results: Word Count Tool 1.5.9 and FineCount 3.0</h2>
         <p>Every test file was generated with a known number of words. Both programs ran with their default settings on the same Windows 11 laptop on 4 December 2026.</p>
-        <div class="compare-scroll">
+        <div class="compare-scroll" role="region" aria-label="Accuracy results table" tabindex="0">
           <table class="compare-table">
             <thead><tr><th scope="col">Test file</th><th scope="col">Correct count</th><th scope="col">Word Count Tool</th><th scope="col">FineCount 3.0</th></tr></thead>
             <tbody>
@@ -71,7 +71,7 @@
           </table>
         </div>
         <h3>Speed</h3>
-        <div class="compare-scroll">
+        <div class="compare-scroll" role="region" aria-label="Speed results table" tabindex="0">
           <table class="compare-table">
             <thead><tr><th scope="col">Test</th><th scope="col">Word Count Tool</th><th scope="col">FineCount 3.0</th></tr></thead>
             <tbody>
@@ -80,7 +80,7 @@
             </tbody>
           </table>
         </div>
-        <p class="compare-note">FineCount opens Office files through the Microsoft Office programs installed on the PC, which is why batches of Word files take longer. Its times were measured with a stopwatch on processor activity, so treat them as approximate.</p>
+        <p class="compare-note">The Word speed comparison uses files processed per second because the runs contained different numbers of files. FineCount called Microsoft Word during the test. Its times were measured by observing processor activity and are approximate.</p>
         <h3>Where FineCount does more</h3>
         <p>FineCount lets you switch each part of a Word file on or off separately (text boxes, footnotes, comments, headers, footers), builds quotes and invoices, and is free for home and non-commercial use.</p>
       </div>
@@ -90,15 +90,15 @@
       <div class="wrap">
         <h2 id="facts-title">Other word count programs: what their own sites state</h2>
         <p>We did not test these two programs, so this table repeats only what each official site said on 4 December 2026. Check the linked sites for current details.</p>
-        <div class="compare-scroll">
+        <div class="compare-scroll" role="region" aria-label="Vendor information table" tabindex="0">
           <table class="compare-table">
             <thead><tr><th scope="col"></th><th scope="col">Word Count Tool</th><th scope="col">AnyCount 5D</th><th scope="col">PractiCount &amp; Invoice 4.0</th></tr></thead>
             <tbody>
-              <tr><th scope="row">Scanned files (OCR)</th><td class="ours">Yes, Arabic and English detected automatically</td><td>Yes, you choose the languages</td><td>No</td></tr>
-              <tr><th scope="row">Needs Microsoft Office</th><td class="ours">No</td><td>Not stated</td><td>Yes</td></tr>
+              <tr><th scope="row">Scanned files (OCR)</th><td class="ours">Yes, Arabic and English detected automatically</td><td>Yes, you choose the languages</td><td>Not listed by the vendor</td></tr>
+              <tr><th scope="row">Needs Microsoft Office</th><td class="ours">No</td><td>No, listed as standalone</td><td>Yes, listed in system requirements</td></tr>
               <tr><th scope="row">Free trial</th><td class="ours">4 days, every feature, no card</td><td>30 days, 10 counts a day</td><td>15 days</td></tr>
               <tr><th scope="row">Price</th><td class="ours">From 69 AED a month for 2 users</td><td>From 12 EUR a month per user</td><td>From 59.95 USD, one-time</td></tr>
-              <tr><th scope="row">Official site</th><td class="ours"><a href="/">routineoff.com</a></td><td><a href="https://www.anycount.com/" rel="nofollow noopener">anycount.com</a></td><td><a href="https://www.practiline.com/" rel="nofollow noopener">practiline.com</a></td></tr>
+              <tr><th scope="row">Official sources</th><td class="ours"><a href="/">RoutineOff</a></td><td><a href="https://www.anycount.com/product/product-info/" rel="nofollow noopener">Features and pricing</a></td><td><a href="https://practiline.com/download.htm" rel="nofollow noopener">Trial and requirements</a> · <a href="https://practiline.com/order.htm" rel="nofollow noopener">Pricing</a></td></tr>
             </tbody>
           </table>
         </div>
@@ -110,7 +110,7 @@
         <h2 id="method-title">How we tested</h2>
         <ol class="sample-files">
           <li>We generated 41 test files with a known word total in each: Word, Excel, PowerPoint, text and scanned PDFs, images and text files, in English and Arabic.</li>
-          <li>Each program counted the same files with its default settings on the same laptop (Intel Core i5-12500H, Windows 11).</li>
+          <li>We used the default settings for the accuracy tests and the same laptop for both tools (Intel Core i5-12500H, Windows 11). The speed table lists the separate DOCX run sizes.</li>
           <li>The results apply to these versions and these files: Word Count Tool 1.5.9 and FineCount 3.0.1. Your own files may behave differently, so run the free trial on a real project before you decide.</li>
         </ol>
         <p class="compare-note">AnyCount, PractiCount and FineCount are trademarks of their respective owners. RoutineOff is not affiliated with them. Found a mistake on this page? <a href="/contact/">Tell us</a> and we will correct it.</p>
