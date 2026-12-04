@@ -1,0 +1,15 @@
+.calculator-hero .hero-grid { align-items: start; }
+.calculator-card { padding: clamp(16px, 3vw, 24px); }
+#page-calculator { display: grid; gap: 14px; margin-block-start: 16px; }
+#page-calculator label { display: grid; gap: 5px; font-weight: 700; }
+#page-calculator input { width: 100%; padding: 9px 12px; min-height: 44px; border: 1px solid #71877b; border-radius: 8px; color: var(--ink); background: white; font: inherit; }
+#page-calculator input:focus-visible, #page-calculator button:focus-visible { outline: 3px solid #168b69; outline-offset: 3px; }
+#page-calculator button { justify-self: start; border: 0; cursor: pointer; font-family: inherit; }
+.calculator-result { display: grid; gap: 6px; padding-block-start: 12px; border-block-start: 1px solid var(--line); }
+.calculator-result[hidden], #page-calculator[hidden] { display: none; }
+.calculator-help { font-size: 14px; color: var(--soft-ink); }
+.calculator-example { align-items: start; }
+.calculator-example p + p { margin-block-start: 12px; }
+.calculator-example li { display: list-item; margin-inline-start: 1.25em; padding-inline-start: .25em; }
+.calculator-example ol { padding-inline-start: 12px; }
+html[lang="en"] body { font-family: system-ui, sans-serif; }

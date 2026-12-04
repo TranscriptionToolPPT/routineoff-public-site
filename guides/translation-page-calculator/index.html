@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10342a">
+  <title>Translation Page Calculator: Words to Pages | RoutineOff</title>
+  <meta name="description" content="Convert a project’s word count into translation pages using your agreed words per page. See the unrounded result and the batch total rounded up, with a worked Excel example.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://routineoff.com/guides/translation-page-calculator/">
+  <link rel="alternate" hreflang="ar" href="https://routineoff.com/ar/guides/translation-page-calculator/">
+  <link rel="alternate" hreflang="en" href="https://routineoff.com/guides/translation-page-calculator/">
+  <link rel="alternate" hreflang="x-default" href="https://routineoff.com/guides/translation-page-calculator/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Translation Page Calculator: Words to Pages">
+  <meta property="og:description" content="Convert the total word count to translation pages using your agreed page size.">
+  <meta property="og:url" content="https://routineoff.com/guides/translation-page-calculator/">
+  <meta property="og:image" content="https://routineoff.com/og-word-count-tool.png">
+  <link rel="stylesheet" href="/ar/word-count-for-translation-offices/translation-offices.css">
+  <link rel="stylesheet" href="/assets/translation-page-calculator.css">
+  <script src="/assets/translation-page-calculator.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-content">
+      <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">WC</span><span class="brand-name"><strong>Word Count Tool</strong><span>by RoutineOff</span></span></a>
+      <a class="header-download" href="/ar/guides/translation-page-calculator/" hreflang="ar" lang="ar">العربية</a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero calculator-hero" aria-labelledby="main-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <h1 id="main-title">Translation page <em>calculator</em></h1>
+          <p class="lead">Divide the total word count by the agreed number of words per translation page. Round up once for the full batch if that is your office’s policy.</p>
+          <div class="hero-actions"><a class="hero-jump" href="#example">See a worked Excel example <span aria-hidden="true">↓</span></a></div>
+        </div>
+        <div class="report calculator-card" aria-labelledby="calculator-title">
+          <h2 id="calculator-title">Convert words to translation pages</h2>
+          <p class="calculator-help" id="page-rule">Use your agreed page size. The default of 200 words is an editable example.</p>
+          <form id="page-calculator" aria-describedby="page-rule" hidden novalidate>
+            <label>Total words <input name="words" type="text" inputmode="numeric" value="293" data-min="0" data-error="Enter a whole word count from zero to one billion, such as 1,396."></label>
+            <label>Words per page <input name="pageSize" type="text" inputmode="numeric" value="200" data-min="1" data-error="Enter a whole page size from 1 to one billion, such as 200."></label>
+            <button class="button dark" type="submit">Calculate pages</button>
+            <div class="calculator-result" id="calculator-result" aria-live="polite" aria-atomic="true" hidden>
+              <p>Before rounding: <strong><bdi data-fraction></bdi></strong></p>
+              <p>Batch total rounded up: <strong><bdi data-rounded></bdi></strong></p>
+            </div>
+          </form>
+          <noscript><p>Enable JavaScript to use the calculator. The formula and a worked example are available below.</p></noscript>
+        </div>
+      </div>
+    </section>
+    <section class="example" id="example" aria-labelledby="example-title">
+      <div class="wrap example-grid calculator-example">
+        <div>
+          <h2 id="example-title">How many translation pages is 293 words?</h2>
+          <p>The exported report counts 114 words in a scanned contract, 112 in a Word brief and 67 in a JPG notice. That gives a total of <strong>293 words</strong>.</p>
+          <p>At 200 words per page, 293 ÷ 200 = 1.465. Rounding up once gives <strong>2 translation pages</strong>. Rounding each of those three files up separately would produce 3.</p>
+          <div class="example-actions">
+            <a class="button dark" href="/ar/word-count-for-translation-offices/samples/word-count-report.xlsx" download>Download the Excel report</a>
+            <a class="text-link" href="/ar/word-count-for-translation-offices/samples/translation-demo-files.zip" download>Download the sample files</a>
+          </div>
+        </div>
+        <ol class="sample-files" aria-label="Calculation steps">
+          <li>Check each file’s word count. For image-based files, review the <a href="/guides/scanned-pdf-word-count/">scanned PDF and OCR workflow</a>.</li>
+          <li>Add the project’s word counts and divide by the agreed words per page.</li>
+          <li>Apply the agreed rounding rule. A translation page is a word-based unit separate from the document’s physical page count.</li>
+        </ol>
+      </div>
+    </section>
+    <section class="wrap final-call" aria-labelledby="final-title">
+      <div><h2 id="final-title">Need the word count for a project?</h2><p>Count the batch in Word Count Tool for Windows, review the per-file totals and export to Excel.</p></div>
+      <a class="button dark" href="/word-count-tool/download/?trial=1">Download for Windows</a>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-content"><nav aria-label="Related links">
+    <a href="/guides/batch-word-count-software/">Batch word count guide</a>
+    <a href="/contact/">Contact RoutineOff</a>
+  </nav></div></footer>
+</body>
+</html>

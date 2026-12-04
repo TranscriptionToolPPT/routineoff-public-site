@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10342a">
+  <title>حاسبة صفحات الترجمة من عدد الكلمات | RoutineOff</title>
+  <meta name="description" content="احسب صفحات الترجمة من إجمالي الكلمات حسب معيار مكتبك، مثل 200 أو 250 كلمة للصفحة. جرّب الحاسبة المجانية وقارن النتيجة بتقرير Excel للملفات التجريبية.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://routineoff.com/ar/guides/translation-page-calculator/">
+  <link rel="alternate" hreflang="ar" href="https://routineoff.com/ar/guides/translation-page-calculator/">
+  <link rel="alternate" hreflang="en" href="https://routineoff.com/guides/translation-page-calculator/">
+  <link rel="alternate" hreflang="x-default" href="https://routineoff.com/guides/translation-page-calculator/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="حاسبة صفحات الترجمة من عدد الكلمات">
+  <meta property="og:description" content="حوّل إجمالي كلمات المشروع إلى صفحات ترجمة حسب معيار مكتبك.">
+  <meta property="og:url" content="https://routineoff.com/ar/guides/translation-page-calculator/">
+  <meta property="og:image" content="https://routineoff.com/og-word-count-tool.png">
+  <link rel="stylesheet" href="/ar/word-count-for-translation-offices/translation-offices.css">
+  <link rel="stylesheet" href="/assets/translation-page-calculator.css">
+  <script src="/assets/translation-page-calculator.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">انتقل إلى المحتوى</a>
+  <header class="site-header">
+    <div class="wrap header-content">
+      <a class="brand" href="/ar/"><span class="brand-mark" aria-hidden="true">WC</span><span class="brand-name" dir="ltr"><strong>Word Count Tool</strong><span>by RoutineOff</span></span></a>
+      <a class="header-download" href="/guides/translation-page-calculator/" hreflang="en" lang="en">English</a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero calculator-hero" aria-labelledby="main-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <h1 id="main-title">حاسبة صفحات الترجمة <em>من عدد الكلمات</em></h1>
+          <p class="lead">اقسم إجمالي كلمات المشروع على عدد الكلمات المتفق عليه لكل صفحة، ثم قرّب إجمالي الدفعة لأعلى إذا كان هذا هو نظام مكتبك.</p>
+          <div class="hero-actions"><a class="hero-jump" href="#example">شوف مثالًا بتقرير Excel فعلي <span aria-hidden="true">↓</span></a></div>
+        </div>
+        <div class="report calculator-card" aria-labelledby="calculator-title">
+          <h2 id="calculator-title">احسب صفحات المشروع</h2>
+          <p class="calculator-help" id="page-rule">استخدم معيار مكتبك. الرقم 200 هنا مثال قابل للتعديل.</p>
+          <form id="page-calculator" aria-describedby="page-rule" hidden novalidate>
+            <label>إجمالي الكلمات <input name="words" type="text" inputmode="numeric" dir="ltr" value="293" data-min="0" data-error="اكتب عدد كلمات صحيحًا بين صفر ومليار، مثل 1396."></label>
+            <label>الكلمات لكل صفحة <input name="pageSize" type="text" inputmode="numeric" dir="ltr" value="200" data-min="1" data-error="اكتب عددًا صحيحًا بين 1 ومليار، مثل 200."></label>
+            <button class="button dark" type="submit">احسب الصفحات</button>
+            <div class="calculator-result" id="calculator-result" aria-live="polite" aria-atomic="true" hidden>
+              <p>قبل التقريب: <strong><bdi data-fraction></bdi></strong></p>
+              <p>إجمالي الصفحات بعد التقريب لأعلى: <strong><bdi data-rounded></bdi></strong></p>
+            </div>
+          </form>
+          <noscript><p>لتشغيل الحاسبة، فعّل JavaScript. تقدر تستخدم المعادلة والمثال الموضحين تحت.</p></noscript>
+        </div>
+      </div>
+    </section>
+    <section class="example" id="example" aria-labelledby="example-title">
+      <div class="wrap example-grid calculator-example">
+        <div>
+          <h2 id="example-title">كام صفحة ترجمة في 293 كلمة؟</h2>
+          <p>في تقرير البرنامج، العقد الممسوح فيه <bdi>114</bdi> كلمة، ومستند Word فيه <bdi>112</bdi>، والصورة فيها <bdi>67</bdi>. الإجمالي <strong>293 كلمة</strong>.</p>
+          <p>على أساس 200 كلمة للصفحة، <bdi>293 ÷ 200 = 1.465</bdi>. لو مكتبك بيقرّب لأعلى على مستوى المشروع، الإجمالي <strong>صفحتان</strong>. تقريب كل ملف على حدة كان هيطلع 3 صفحات.</p>
+          <div class="example-actions">
+            <a class="button dark" href="/ar/word-count-for-translation-offices/samples/word-count-report.xlsx" download>نزّل تقرير Excel للمثال</a>
+            <a class="text-link" href="/ar/word-count-for-translation-offices/#example">شوف ملفات المثال</a>
+          </div>
+        </div>
+        <ol class="sample-files" aria-label="طريقة الحساب">
+          <li>راجع عدّ الكلمات في كل ملف. لو فيه سكان، راجع نتيجة <a href="/ar/guides/scanned-pdf-word-count/">التعرّف الضوئي للـPDF</a>.</li>
+          <li>اجمع كلمات ملفات المشروع واقسم الإجمالي على عدد الكلمات المتفق عليه لكل صفحة.</li>
+          <li>طبّق سياسة التقريب المتفق عليها. صفحة الترجمة هنا وحدة حساب مستقلة عن عدد صفحات المستند.</li>
+        </ol>
+      </div>
+    </section>
+    <section class="wrap final-call" aria-labelledby="final-title">
+      <div><h2 id="final-title">محتاج تعرف عدد كلمات ملفات المشروع؟</h2><p>عدّ الدفعة في Word Count Tool لويندوز، وراجع نتيجة كل ملف وصدّرها إلى Excel.</p></div>
+      <a class="button dark" href="/ar/download/?trial=1">تحميل البرنامج</a>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-content"><nav aria-label="روابط إضافية">
+    <a href="/ar/guides/batch-word-count-software/">دليل عدّ كلمات الدفعات</a>
+    <a href="/ar/word-count-for-translation-offices/">برنامج عدّ الكلمات لمكاتب الترجمة</a>
+    <a href="/contact/?lang=ar">تواصل معنا</a>
+  </nav></div></footer>
+</body>
+</html>
