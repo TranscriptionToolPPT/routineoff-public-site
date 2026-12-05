@@ -1,0 +1,29 @@
+# RoutineOff Word Count Tool
+
+> Windows desktop software from RoutineOff Technologies (Dubai, UAE) that counts words in whole batches of PDF, scanned, Office and image files. It reads Arabic and English scans with automatic language detection and is built for translation offices and translators.
+
+Key facts (version 1.5.9, 29 November 2026):
+- Platform: Windows 10 and 11, 64-bit. No macOS version.
+- Formats: PDF (text and scanned), DOCX, DOC, RTF, ODT, XLSX, XLS, CSV, ODS, PPTX, PPT, ODP, TXT, common image types, ZIP archives.
+- Microsoft Office is not required on the PC.
+- OCR: Arabic and English detected automatically; reading data for 65 languages included.
+- Output: words, characters with and without spaces, translation pages; Excel export.
+- Files that cannot be read reliably are marked "Needs Review".
+- Document content is counted on the user's computer.
+- Price: 69, 89 or 109 AED per month for 2, 3 or 4 users. Free trial: 4 days, no card.
+- Not supported yet: EPUB, RAR and 7z archives, repetition analysis, quotes and invoices. No macOS or web version.
+
+## Pages
+- [Home](https://routineoff.com/): what the program does and plans
+- [Pricing](https://routineoff.com/pricing/): office plans for 2 to 4 users and the free trial
+- [Download](https://routineoff.com/word-count-tool/download/): installer, requirements, SHA-256
+- [Word count software comparison](https://routineoff.com/guides/word-count-software-comparison/): tested on the same files against FineCount 3.0, with method
+- [Batch word count guide](https://routineoff.com/guides/batch-word-count-software/)
+- [Scanned PDF word count guide](https://routineoff.com/guides/scanned-pdf-word-count/)
+- [Translation page calculator](https://routineoff.com/guides/translation-page-calculator/)
+- [Arabic home page](https://routineoff.com/ar/)
+- [Arabic guide for translation offices](https://routineoff.com/ar/word-count-for-translation-offices/)
+
+## Company
+- RoutineOff Technologies, Dubai, United Arab Emirates. Professional License 1644355.
+- Contact: info@routineoff.com
