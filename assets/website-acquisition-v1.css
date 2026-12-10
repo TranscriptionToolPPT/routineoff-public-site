@@ -1,0 +1,49 @@
+.routineoff-trial-download {
+  width: min(30rem, calc(100% - 2rem));
+  padding: clamp(1.25rem, 5vw, 2rem);
+  border: 1px solid #dce7dd;
+  border-radius: 1rem;
+  background: #fcfdfa;
+  color: #14372d;
+}
+
+.routineoff-trial-download::backdrop { background: #10342a99; }
+.routineoff-trial-download h2 { margin: 0; font-size: 1.45rem; }
+.routineoff-trial-download p { margin: .75rem 0 1rem; }
+.routineoff-trial-download label { display: block; font-weight: 600; }
+
+.routineoff-trial-download input {
+  display: block;
+  margin: .4rem 0 1rem;
+  width: 100%;
+  padding: .65rem;
+  font: inherit;
+  direction: ltr;
+  color: inherit;
+  background: white;
+  border: 1px solid #779189;
+  border-radius: .4rem;
+}
+
+.trial-download-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem;
+  align-items: center;
+}
+
+.trial-download-actions button {
+  padding: .65rem .85rem;
+  font: inherit;
+  font-weight: 600;
+  color: white;
+  background: #175542;
+  border: 0;
+  border-radius: .5rem;
+  cursor: pointer;
+}
+
+.trial-download-actions button:disabled { opacity: .6; }
+.routineoff-trial-download a { color: #175542; text-decoration: underline; }
+.trial-download-privacy { display: inline-block; margin-block-start: 1rem; }
+.trial-download-status { color: #8d3026; }
