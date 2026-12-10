@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://routineoff.com/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://routineoff.com/ar/</loc>
@@ -10,13 +10,14 @@
   </url>
   <url>
     <loc>https://routineoff.com/guides/batch-word-count-software/</loc>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://routineoff.com/ar/guides/batch-word-count-software/</loc>
   </url>
   <url>
     <loc>https://routineoff.com/guides/scanned-pdf-word-count/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://routineoff.com/ar/guides/scanned-pdf-word-count/</loc>
@@ -29,8 +30,12 @@
     <loc>https://routineoff.com/ar/download/</loc>
   </url>
   <url>
+    <loc>https://routineoff.com/word-count-for-translation-offices/</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
     <loc>https://routineoff.com/ar/word-count-for-translation-offices/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://routineoff.com/guides/translation-page-calculator/</loc>

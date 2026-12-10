@@ -23,6 +23,7 @@
 }
 *, *::before, *::after { box-sizing: border-box; }
 body { margin: 0; background: var(--paper); color: var(--ink); font-family: "IBM Plex Sans Arabic", Tahoma, Arial, sans-serif; line-height: 1.6; }
+html[lang="en"] body { font-family: system-ui, sans-serif; }
 h1, h2, p { margin: 0; }
 h1, h2 { line-height: 1.28; }
 a { color: inherit; text-underline-offset: .25em; }

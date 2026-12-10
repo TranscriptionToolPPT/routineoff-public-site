@@ -22,6 +22,7 @@ Key facts (version 1.5.9, 29 November 2026):
 - [Scanned PDF word count guide](https://routineoff.com/guides/scanned-pdf-word-count/)
 - [Translation page calculator](https://routineoff.com/guides/translation-page-calculator/)
 - [Arabic home page](https://routineoff.com/ar/)
+- [Word count for translation offices](https://routineoff.com/word-count-for-translation-offices/): three sample files and their Excel report
 - [Arabic guide for translation offices](https://routineoff.com/ar/word-count-for-translation-offices/)
 
 ## Company
