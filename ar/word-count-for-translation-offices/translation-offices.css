@@ -94,6 +94,7 @@ a:focus-visible { outline: 3px solid #168b69; outline-offset: 5px; }
 .sample-files strong, .sample-files small { display: block; }
 .sample-files small { color: var(--soft-ink); }
 .final-call { display: flex; justify-content: space-between; align-items: center; gap: 22px; padding-block: clamp(35px, 5vw, 60px); }
+.final-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; }
 .site-footer { border-top: 1px solid var(--line); }
 .site-footer nav { padding-block: 10px; }
 @media (max-width: 760px) {
